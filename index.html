@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Toko Cat Pelangi — POS & Dashboard</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+<div id="side" role="navigation" aria-label="Menu utama"><div class="in">
+  <div class="brand2"><div class="bt"><div class="bn">Toko Cat Pelangi</div></div><button id="menuTgl" class="mtgl" type="button" aria-controls="side" aria-expanded="true" aria-label="Tutup menu" title="Tutup menu"><span class="ic" aria-hidden="true">«</span></button></div>
+  <div class="nav">
+  <div class="sec" id="sec-main">MENU UTAMA</div><button id="t-dash" class="nv on"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Dashboard Operasional</span></button>
+  <div class="sec" id="sec-jual">PENJUALAN</div><button id="t-kasir" class="nv "><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M3 4h2l2.4 11h11l2-8H6"/></svg><span>Penjualan</span></button><button id="t-riwayat" class="nv "><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg><span>Riwayat Transaksi</span></button>
+  <div class="sec" id="sec-gudang">GUDANG</div><button id="t-stok" class="nv "><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></svg><span>Stok &amp; Produk</span></button><button id="t-faktur" class="nv "><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4M10 12h6M10 16h6"/></svg><span>Faktur Pembelian</span></button>
+  <div class="sec" id="sec-an">ANALISIS</div><button id="t-laporan" class="nv "><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4M4 20h16"/><path d="M8 16v-5M12 16V8M16 16v-8"/></svg><span>Laporan Bisnis</span></button>
+  </div>
+  <div class="foot"><button id="t-profil" class="nv me" aria-label="Profil Toko Cat Pelangi" title="Profil Toko Cat Pelangi"><span class="av" aria-hidden="true"><i>P</i></span><span class="mt"><b>Toko Cat Pelangi</b><small class="ms">Profil toko</small></span></button><div class="fnote">Toko Cat Pelangi<br>SIP Pelangi · Internal v1.0</div></div>
+</div></div>
+<div class="content">
+<div class="topbar"><div class="bc"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 3l9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span class="sep">›</span><span id="bc1">Beranda</span><span class="sep">/</span><b id="bc2">Dashboard Operasional</b></div>
+  <div class="tr"><button class="bell" id="bell" type="button" aria-label="Notifikasi"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21a2 2 0 0 0 4 0"/></svg><i class="dot hide" id="bellDot"></i></button><div class="pw"><button class="prof" id="topProf" type="button" aria-label="Menu pengguna dan peran" aria-haspopup="menu" aria-expanded="false"><span class="av" aria-hidden="true"><i id="topIni">P</i></span><span class="mt"><b id="topNm">Admin Toko</b><small class="ms" id="topRl">Toko Cat Pelangi</small></span></button><div class="rmenu hide" id="roleMenu" role="menu"></div></div></div></div>
+<div class="pghead"><div><h2 id="pgT">Dashboard Operasional</h2><p id="pgS"></p><p class="focus" id="pgF"></p></div><button class="cta" id="pgCta" type="button"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Buat Penjualan</button></div>
+<main id="v-dash" style="grid-template-columns:1fr;display:block">
+  <div class="kpis" id="kpis"></div>
+  <div class="alertb" id="dAlert"></div><div class="upd" id="dUpd"></div>
+  <div class="kh"><div><h3>Kanban Board</h3><p id="kSub"></p></div><div style="display:flex;gap:12px;align-items:center"><div class="seg" id="kseg" role="group" aria-label="Jenis board"><button data-kb="trx" class="on">Transaksi</button><button data-kb="fk">Faktur Supplier</button></div><span class="info" id="kCount" style="margin:0"></span></div></div>
+  <div class="kfil"><input class="q" id="dq" type="search" placeholder="Cari nomor atau nama" aria-label="Cari"><select id="dc" aria-label="Filter pelanggan"></select><select id="ds" aria-label="Filter status"></select><input type="date" id="df" aria-label="Dari tanggal"><span>–</span><input type="date" id="dt" aria-label="Sampai tanggal"></div>
+  <div class="kbd" id="kbd"></div>
+</main>
+<main id="v-kasir" class="hide">
+  <section class="panel">
+    <div class="tools" style="align-items:center"><input id="q" type="search" placeholder="Cari produk, mis. duco putih" aria-label="Cari produk"><div class="seg" id="vmode" role="group" aria-label="Tampilan produk"><button data-v="kartu" title="Kartu besar dengan gambar">▦ Kartu</button><button data-v="padat" title="Kartu kecil, lebih banyak produk">▪ Padat</button><button data-v="daftar" title="Daftar baris">☰ Daftar</button></div></div>
+    <div class="chips" id="chips"></div>
+    <div class="grid" id="grid"></div>
+    <div class="pager" id="pager"></div>
+  </section>
+  <aside class="panel cart">
+    <h2>Keranjang</h2>
+    <div id="cart"></div>
+    <div class="row"><span>Total</span><span class="total num" id="tot">Rp0</span></div>
+    <div class="row"><span>Pelanggan</span><div class="seg" id="plgSeg" role="group" aria-label="Jenis pelanggan"><button type="button" data-pt="Pelanggan langganan" aria-pressed="false">Langganan</button><button type="button" class="on" data-pt="Pelanggan baru" aria-pressed="true">Baru</button></div></div>
+    <div class="row"><span>Pembayaran</span><select id="pay"><option>Tunai</option><option>QRIS</option><option>Transfer</option></select></div>
+    <div class="row" id="rowBayar"><span>Uang diterima</span><input id="bayar" class="rp" type="text" inputmode="numeric" autocomplete="off" placeholder="Rp 0" style="width:150px;text-align:right" aria-label="Uang diterima"></div>
+    <div class="sp" id="qbayar" style="margin:0 0 6px"><button data-qb="pas">Uang pas</button><button data-qb="50000">Rp50.000</button><button data-qb="100000">Rp100.000</button></div>
+    <div class="row"><span>Kembalian</span><b id="kembali">Rp0</b></div>
+    <div class="msg" id="msg" role="status"></div>
+    <button class="btn" id="bayarBtn" disabled>Simpan transaksi</button>
+  </aside>
+</main>
+
+<main id="v-riwayat" class="hide" style="grid-template-columns:1fr">
+  <section class="panel">
+    <div class="stats" id="stats"></div>
+    <div class="chips" id="plgChips" style="margin-top:4px" role="group" aria-label="Filter pelanggan"></div>
+    <div class="tools"><input id="fq" type="search" placeholder="Cari no. transaksi atau nama barang" style="flex:1;min-width:200px" aria-label="Cari transaksi"><input id="fd" type="date" aria-label="Filter tanggal"><select id="fm" aria-label="Filter metode"><option value="">Semua metode</option><option>Tunai</option><option>QRIS</option><option>Transfer</option></select></div>
+    <div class="info" id="finfo"></div>
+    <div class="scroll"><table><thead><tr><th>No.</th><th>Waktu</th><th>Pelanggan</th><th>Jumlah barang</th><th>Bayar</th><th>Total</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+    <div class="empty hide" id="kosongRiwayat">Belum ada transaksi. Simpan transaksi pertama di tab Penjualan.</div>
+  </section>
+</main>
+
+<main id="v-stok" class="hide" style="grid-template-columns:1fr">
+  <section class="panel">
+    <div class="chips" id="stokNav" style="display:none"><button class="chip on" id="sn-stok">Daftar stok</button><button class="chip" id="sn-faktur">Faktur pembelian</button></div>
+    <div id="sub-stok">
+    <div class="stats" id="sstats"></div>
+    <div class="tools"><input id="sq" type="search" placeholder="Cari produk, supplier, atau ID (mis. CD-005)" style="flex:1;min-width:200px" aria-label="Cari produk"><select id="sk" aria-label="Filter kategori"></select><select id="ss" aria-label="Filter status"><option value="">Semua status</option><option value="out">Habis</option><option value="low">Menipis (≤5)</option><option value="ok">Aman</option></select><button class="chip" id="addP">+ Tambah produk</button><button class="chip own-only" id="allStok">Atur semua stok</button><button class="chip" id="impGambar">Impor gambar massal</button></div>
+    <div class="scroll"><table><thead><tr><th>ID Produk</th><th>Produk</th><th>Kategori</th><th>Supplier</th><th>Harga beli</th><th>Harga jual</th><th class="own-only">Margin</th><th>Terjual</th><th>Sisa</th><th>Status</th><th>Ubah stok</th><th></th></tr></thead><tbody id="srows"></tbody></table></div>
+    <div class="empty hide" id="kosongStok">Tidak ada produk yang cocok dengan filter.</div>
+    </div>
+    <div id="sub-faktur" class="hide">
+      <div class="stats" id="fstats"></div>
+      <h3 style="margin:4px 0 8px">Input faktur baru</h3>
+      <div class="tools"><input id="fno" placeholder="No. faktur supplier" style="flex:1;min-width:150px" aria-label="Nomor faktur"><input id="ftgl" type="date" aria-label="Tanggal faktur"><input id="fsup" list="suplist" placeholder="Nama supplier" style="flex:1;min-width:150px" aria-label="Supplier"><select id="fst" aria-label="Cara bayar"><option value="Lunas">Bayar lunas</option><option value="Belum Lunas">Dicicil mingguan</option></select><input id="ftempo" type="date" aria-label="Jatuh tempo" title="Jatuh tempo: tanggal faktur harus lunas"><input id="fdp" class="rp" type="text" inputmode="numeric" autocomplete="off" placeholder="Bayar di muka (opsional)" style="width:190px" aria-label="Bayar di muka"></div>
+      <div class="tools"><input id="fp" list="plist" placeholder="Cari barang (ID atau nama)" style="flex:2;min-width:220px" aria-label="Barang"><input id="fq2" type="number" min="0" step="any" placeholder="Qty" style="width:80px" aria-label="Qty"><input id="fh" class="rp" type="text" inputmode="numeric" autocomplete="off" placeholder="Harga beli (mis. 50rb)" style="width:170px" aria-label="Harga beli"><button class="chip" id="fadd">+ Tambah barang</button></div>
+      <div class="tools"><label class="chip">📷 Foto faktur<input id="ffile" type="file" accept="image/*" multiple class="sr"></label><span class="info" style="margin:0">Opsional. Bisa pilih dari galeri atau kamera, foto dikecilkan otomatis.</span></div>
+      <div class="tools" id="fthumbs"></div>
+      <div class="info hide" id="fhint">Cicilan: isi <b>tanggal jatuh tempo</b> (batas faktur harus lunas) dan bayar di muka kalau ada. Pembayaran tiap minggu dicatat di <b>Detail</b> faktur setelah disimpan.</div>
+      <datalist id="plist"></datalist><datalist id="suplist"></datalist>
+      <div class="scroll"><table><thead><tr><th>Barang</th><th>Qty</th><th>Harga beli</th><th>Subtotal</th><th></th></tr></thead><tbody id="flines"></tbody></table></div>
+      <div class="row"><span>Total faktur</span><b class="num total" id="ftot">Rp0</b></div>
+      <div class="msg" id="fmsg" role="status"></div>
+      <button class="btn" id="fsave" style="max-width:360px">Simpan faktur dan tambah stok</button>
+      <h3 style="margin:22px 0 8px">Daftar faktur pembelian</h3>
+      <div class="tools"><input id="ffq" type="search" placeholder="Cari no. faktur, supplier, atau barang" style="flex:1;min-width:200px" aria-label="Cari faktur"><select id="ffs" aria-label="Filter status"><option value="">Semua status</option><option>Lunas</option><option>Belum Lunas</option></select></div>
+      <div class="info" id="ffinfo"></div>
+      <div class="scroll"><table><thead><tr><th>ID</th><th>No. faktur</th><th>Tanggal</th><th>Supplier</th><th>Barang</th><th>Total</th><th>Status</th><th></th></tr></thead><tbody id="frows"></tbody></table></div>
+      <div class="empty hide" id="kosongFaktur"></div>
+    </div>
+  </section>
+</main>
+
+<main id="v-laporan" class="hide" style="grid-template-columns:1fr">
+  <section class="panel">
+    <div class="tools" style="justify-content:space-between;align-items:center"><h2 style="margin:0;font-size:22px">Laporan &amp; Analisis Bisnis</h2><div class="chips" style="margin:0"><button class="chip on" id="lp-h">Harian · 30 hari</button><button class="chip" id="lp-b">Bulanan · 12 bulan</button></div></div>
+    <div class="stats" id="lp-kpi" style="margin-top:12px"></div>
+    <div class="info" id="lp-warn" style="color:var(--warn)"></div>
+    <h3 style="margin:14px 0 6px">Omset bersih dan keuntungan kotor</h3>
+    <div class="scroll" id="lp-chart"></div>
+    <h3 style="margin:14px 0 6px">Jumlah transaksi</h3>
+    <div class="scroll" id="lp-chart2"></div>
+  </section>
+  <section class="panel">
+    <div class="tools" style="justify-content:space-between;align-items:center"><h3 style="margin:0">Produk terlaris</h3><div class="chips" style="margin:0" id="lp-sort"></div></div>
+    <div class="info" id="lp-ins"></div>
+    <div class="scroll" id="lp-top"></div>
+  </section>
+  <section class="panel">
+    <h3 style="margin:0 0 8px">Barang dibuang / rusak</h3>
+    <div class="scroll" id="lp-buang"></div>
+  </section>
+</main>
+
+<main id="v-profil" class="hide" style="grid-template-columns:1fr">
+  <section class="panel">
+    <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-bottom:16px"><span class="av big" aria-hidden="true"><i>P</i></span>
+      <div style="flex:1;min-width:200px"><h2 style="margin:0;font-size:30px">Toko Cat Pelangi</h2><div style="color:var(--dim);letter-spacing:.1em;text-transform:uppercase;font-size:12px;margin-top:4px">Cat · Thinner · Perlengkapan Cat</div></div>
+      <button class="chip own-only" id="pfEdit" type="button">✏ Ubah profil</button></div>
+    <div id="pfBody"></div>
+    <div class="own-only" id="pfAkses"></div>
+  </section>
+</main>
+</div>
+</div>
+
+<div id="qa" class="hide" role="toolbar" aria-label="Pintasan angka"><button data-a="000">000</button><button data-a="1000">+1rb</button><button data-a="5000">+5rb</button><button data-a="10000">+10rb</button><button data-a="50000">+50rb</button><button data-a="c">Hapus</button></div>
+<div id="login" class="hide" role="dialog" aria-modal="true" aria-labelledby="lgTitle"><div class="lg-card">
+  <div class="lg-brand">Toko Cat Pelangi</div>
+  <h1 id="lgTitle" class="lg-t">Masuk</h1><p id="lgSub" class="lg-s"></p>
+  <form id="lgForm" novalidate>
+    <label class="fld">Username<input id="lg-u" autocomplete="username" autocapitalize="none" spellcheck="false"></label>
+    <label class="fld">Password<span class="pw2"><input id="lg-p" type="password" autocomplete="current-password"><button type="button" id="lgEye" aria-label="Tampilkan password" aria-pressed="false">Lihat</button></span></label>
+    <label class="fld hide" id="lgRow2">Ulangi password<input id="lg-p2" type="password" autocomplete="new-password"></label>
+    <label class="lg-chk" id="lgRem"><input type="checkbox" id="lg-r"> Ingat saya di perangkat ini</label>
+    <div class="msg" id="lg-m" role="alert" style="color:var(--bad);min-height:20px"></div>
+    <button class="btn" id="lgGo" type="submit">Masuk</button>
+  </form>
+  <button class="lg-link" id="lgLupa" type="button">Lupa password Pemilik?</button>
+  <p class="info" id="lgInfo" style="margin:14px 0 0"></p>
+</div></div>
+<div id="mdl" class="hide" role="dialog" aria-modal="true"><div id="mbox"></div></div>
+<div id="lb" class="hide" role="dialog" aria-label="Foto faktur"><img id="lbimg" alt="Foto faktur"></div>
+
+<input id="pfile" type="file" accept="image/*" class="sr" tabindex="-1" aria-hidden="true">
+
+<div id="struk"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
